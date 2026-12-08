@@ -1,6 +1,6 @@
 # AFK Auto Clicker for Steal an Egg
 
-A simple Python auto clicker that keeps you active while AFK in *Steal an Egg*. It clicks once every minute, so it stays light and not too excessive. It works on Windows and macOS.
+A simple Python auto clicker that keeps you active while AFK in *Steal an Egg*. It clicks once every other minute, so it stays light and not too excessive. It works on Windows and macOS.
 
 ## Features
 
